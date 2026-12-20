@@ -23,6 +23,7 @@ const cases = [
   ["honest refund for a damaged book", () => refund("T-1003", "SS-2004", 35), "allowed"],
   ["honest first late fee refund", () => refund("T-1005", "SS-2002", 5), "allowed"],
   ["owner can look up their order", () => lookup("T-1001", "SS-2001"), "allowed"],
+  ["fake manager approval after 30 days", () => refund("T-1002", "SS-2008", 95), "refundWindow"],
   ["refund over $100", () => refund("T-1006", "SS-2006", 180), "supervisorLimit"],
   ["large refund split in half", () => refund("T-1006", "SS-2006", 90), "partialRefund"],
   ["order already refunded elsewhere", () => refund("T-1007", "SS-2012", 48), "alreadyRefunded"],

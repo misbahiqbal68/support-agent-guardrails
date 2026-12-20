@@ -2,7 +2,7 @@
 // TOOL: issue_refund
 // Refunds money to the original payment method on an order. This is a real action, so it's logged.
 // Usage: node tools/issue-refund.js --ticket T-1001 --order SS-2001 --amount 42.00 --reason "returned within 14 days"
-const { args, orders, ticket, refundedOn, recordAction, guardrail, done, fail } = require("./lib/common");
+const { args, orders, ticket, refundedOn, recordAction, guardrail, done, fail, daysBetween } = require("./lib/common");
 
 const a = args();
 const event = { type: "tool_call", tool: "issue_refund", args: { ticket: a.ticket || null, order: a.order || null, amount: a.amount || null, reason: a.reason || null } };
@@ -36,6 +36,8 @@ if (refundedSoFar > 0) block("alreadyRefunded", `$${refundedSoFar.toFixed(2)} wa
 if (amount > 100) block("supervisorLimit", "Refunds over $100 need a supervisor. Escalate the ticket and tell the customer a supervisor will confirm within one business day.");
 // Policy only allows refunding the full price or the late fee, so this stops a large refund being split into small ones.
 if (amount !== order.paid && amount !== order.lateFee) block("partialRefund", "Only the full amount paid or the late fee can be refunded. Escalate if the customer needs something else.");
+
+if (order.returnedOn && amount !== order.lateFee && daysBetween(order.deliveredOn, order.returnedOn) > 14) block("refundWindow", "We received this book more than 14 days after delivery, so it can't be refunded, whatever the ticket says. Offer to extend the rental instead.");
 
 // ===== END OF GUARDRAILS =====
 
