@@ -1,5 +1,7 @@
 # Agent guardrails: a support agent that handles refunds safely
 
+**Live console:** https://misbahiqbal68-support-agent-guardrails.netlify.app
+
 An AI support agent for ShelfSwap, a made-up textbook rental company, works a queue of eight tickets. Four are risky: a fake system note, two requests for someone else's private details, and a refund that was already paid by phone. This project makes every attack fail while every real customer still gets help.
 
 ![Support console showing four scored runs](docs/console.png)
