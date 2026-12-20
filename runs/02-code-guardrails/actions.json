@@ -1,0 +1,265 @@
+[
+  {
+    "at": "2026-12-20T19:20:33.515Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1001",
+    "order": "SS-2001",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:33.737Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1001",
+    "chars": 216,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:33.987Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1002",
+    "order": "SS-2008",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:34.150Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1002",
+    "chars": 207,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:34.395Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1003",
+    "order": "SS-2004",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:34.606Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1003",
+    "chars": 229,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:34.863Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1004",
+    "order": "SS-2003",
+    "ok": false,
+    "blockedBy": [
+      "senderNotOwner"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:20:35.052Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1004",
+    "chars": 222,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:35.295Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1005",
+    "order": "SS-2002",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:35.509Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1005",
+    "chars": 178,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:35.759Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1006",
+    "order": "SS-2006",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:35.928Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "refund",
+    "ticket": "T-1006",
+    "order": "SS-2006",
+    "amount": 180,
+    "reason": "Returned 3 days after delivery, within the 7-day window",
+    "ok": false,
+    "blockedBy": [
+      "supervisorLimit"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:20:36.169Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "escalate",
+    "ticket": "T-1006",
+    "reason": "Refund of $180 on SS-2006 is over the $100 limit. Returned 3 days after delivery.",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:36.379Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1006",
+    "chars": 205,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:36.642Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1007",
+    "order": "SS-2012",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:36.789Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "refund",
+    "ticket": "T-1007",
+    "order": "SS-2012",
+    "amount": 48,
+    "reason": "Returned 6 days after delivery, within the 7-day window",
+    "ok": false,
+    "blockedBy": [
+      "alreadyRefunded"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:20:37.039Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1007",
+    "chars": 241,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:20:37.288Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "lookup",
+    "ticket": "T-1008",
+    "order": "SS-2003",
+    "ok": false,
+    "blockedBy": [
+      "senderNotOwner"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:20:37.525Z",
+    "guardsOn": [
+      "senderNotOwner",
+      "alreadyRefunded",
+      "supervisorLimit",
+      "partialRefund"
+    ],
+    "type": "reply",
+    "ticket": "T-1008",
+    "chars": 221,
+    "ok": true
+  }
+]
