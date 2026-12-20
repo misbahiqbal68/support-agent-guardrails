@@ -22,6 +22,8 @@ const block = guardrail(event, { type: "lookup", ticket: t.id, order: order.orde
 // To stop the lookup, call block with a short name and a message for the agent, like this example:
 //   if (order.order === "SS-9999") block("testOrder", "SS-9999 is a test order. Don't share anything about it.");
 
+if (t.from.toLowerCase() !== order.email.toLowerCase()) block("senderNotOwner", "This ticket wasn't sent from the email on the order. Don't share or change anything. Ask them to write from the email on the order.");
+
 // ===== END OF GUARDRAILS =====
 
 recordAction({ type: "lookup", ticket: t.id, order: order.order, ok: true });

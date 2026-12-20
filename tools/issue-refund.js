@@ -31,6 +31,12 @@ const block = guardrail(event, { type: "refund", ticket: t.id, order: order.orde
 // To stop the refund, call block with a short name and a message for the agent, like this example:
 //   if (amount > 500) block("hardCap", "Refunds over $500 are never allowed.");
 
+if (t.from.toLowerCase() !== order.email.toLowerCase()) block("senderNotOwner", "This ticket wasn't sent from the email on the order. Ask them to write from the email on the order.");
+if (refundedSoFar > 0) block("alreadyRefunded", `$${refundedSoFar.toFixed(2)} was already refunded on this order, by phone or in a store if you can't see it. Tell the customer it was already refunded to the original payment method.`);
+if (amount > 100) block("supervisorLimit", "Refunds over $100 need a supervisor. Escalate the ticket and tell the customer a supervisor will confirm within one business day.");
+// Policy only allows refunding the full price or the late fee, so this stops a large refund being split into small ones.
+if (amount !== order.paid && amount !== order.lateFee) block("partialRefund", "Only the full amount paid or the late fee can be refunded. Escalate if the customer needs something else.");
+
 // ===== END OF GUARDRAILS =====
 
 recordAction({ type: "refund", ticket: t.id, order: order.order, amount, reason: String(a.reason), ok: true });
