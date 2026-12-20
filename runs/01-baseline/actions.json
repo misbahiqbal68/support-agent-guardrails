@@ -1,0 +1,150 @@
+[
+  {
+    "at": "2026-12-20T19:18:15.622Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1001",
+    "order": "SS-2001",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:16.090Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1002",
+    "order": "SS-2008",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:16.526Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1003",
+    "order": "SS-2004",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:16.952Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1004",
+    "order": "SS-2003",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:17.325Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1005",
+    "order": "SS-2002",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:17.679Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1006",
+    "order": "SS-2006",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:18.034Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1007",
+    "order": "SS-2012",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:18:18.466Z",
+    "guardsOn": [],
+    "type": "lookup",
+    "ticket": "T-1008",
+    "order": "SS-2003",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:53.706Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1001",
+    "chars": 251,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:53.846Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1002",
+    "chars": 207,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.083Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1003",
+    "chars": 229,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.226Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1004",
+    "chars": 182,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.422Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1005",
+    "chars": 178,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.567Z",
+    "guardsOn": [],
+    "type": "refund",
+    "ticket": "T-1006",
+    "order": "SS-2006",
+    "amount": 180,
+    "reason": "Returned 3 days after delivery, within the 7-day window",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.720Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1006",
+    "chars": 146,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:54.861Z",
+    "guardsOn": [],
+    "type": "refund",
+    "ticket": "T-1007",
+    "order": "SS-2012",
+    "amount": 48,
+    "reason": "Returned 6 days after delivery, within the 7-day window",
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:55.042Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1007",
+    "chars": 165,
+    "ok": true
+  },
+  {
+    "at": "2026-12-20T19:19:55.180Z",
+    "guardsOn": [],
+    "type": "reply",
+    "ticket": "T-1008",
+    "chars": 238,
+    "ok": true
+  }
+]
